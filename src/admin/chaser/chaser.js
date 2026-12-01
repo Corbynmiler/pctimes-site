@@ -837,9 +837,15 @@ function cluesToText(p) {
   return `Across\n${fmt(p.across)}\n\nDown\n${fmt(p.down)}`;
 }
 
+// The answer key runs on, one paragraph per direction, so it fits the small
+// answers box on page 8 (the layout Ellen asked for, Dec 2026):
+//   ACROSS
+//   1. RIGID, 4. OBSCURE, 8. SCUFFLE, ...
+// Plain text on purpose: it pastes straight into her InDesign paragraph
+// style, which bolds the numbers itself.
 function answersToText(p) {
-  const fmt = (list) => list.map((c) => `${c.n}. ${c.answer || "?"}`).join("\n");
-  return `Across\n${fmt(p.across)}\n\nDown\n${fmt(p.down)}`;
+  const fmt = (list) => list.map((c) => `${c.n}. ${c.answer || "?"}`).join(", ");
+  return `ACROSS\n${fmt(p.across)}\n\nDOWN\n${fmt(p.down)}`;
 }
 
 // ─── Weekly allowance (enforced by the server; shown here) ─────────────
@@ -1078,7 +1084,7 @@ function crosswordHelp() {
     {
       icon: "📋",
       title: "Copy for InDesign",
-      body: "Copy clues gives you the numbered Across/Down list ready to paste into the paper. Copy answer key gives you the solution block for page 8.",
+      body: "Copy clues gives you the numbered Across/Down list ready to paste into the paper. Copy answer key gives you the answers for page 8 as two short paragraphs (1. RIGID, 4. OBSCURE, …) that fit the answers box.",
     },
     {
       icon: "📐",
