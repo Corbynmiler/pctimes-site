@@ -386,3 +386,9 @@ slots:
     status: pending
     notes: ''
     chase_log: []
+  - issue_date: '2027-01-29'
+    due_date: '2027-01-20'
+    contributor_key: emma_chatterton_mp
+    status: pending
+    notes: ''
+    chase_log: []
