@@ -383,8 +383,8 @@ slots:
   - issue_date: '2026-12-18'
     due_date: '2026-12-10'
     contributor_key: the_clevedon_association
-    status: pending
-    notes: ''
+    status: received
+    notes: Received on 2026-12-09
     chase_log: []
   - issue_date: '2027-01-29'
     due_date: '2027-01-20'
