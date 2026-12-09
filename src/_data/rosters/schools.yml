@@ -324,3 +324,9 @@ slots:
     status: received
     notes: 'Barfoots agent: Matthew Brown; Received on 2026-12-09'
     chase_log: []
+  - issue_date: '2027-03-05'
+    due_date: '2027-01-28'
+    contributor_key: brookby
+    status: pending
+    notes: ''
+    chase_log: []
