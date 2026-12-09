@@ -359,8 +359,8 @@ slots:
   - issue_date: '2026-11-27'
     due_date: '2026-11-19'
     contributor_key: franklin_local_board
-    status: pending
-    notes: ''
+    status: received
+    notes: Received on 2026-12-09
     chase_log: []
   - issue_date: '2026-12-04'
     due_date: '2026-11-26'
