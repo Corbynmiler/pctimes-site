@@ -371,8 +371,8 @@ slots:
   - issue_date: '2026-12-04'
     due_date: '2026-11-26'
     contributor_key: howick_village_association
-    status: pending
-    notes: ''
+    status: received
+    notes: Received on 2026-12-09
     chase_log: []
   - issue_date: '2026-12-11'
     due_date: '2026-12-03'
