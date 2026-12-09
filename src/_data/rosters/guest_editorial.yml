@@ -377,8 +377,8 @@ slots:
   - issue_date: '2026-12-11'
     due_date: '2026-12-03'
     contributor_key: andy_baker
-    status: pending
-    notes: ''
+    status: received
+    notes: Received on 2026-12-09
     chase_log: []
   - issue_date: '2026-12-18'
     due_date: '2026-12-10'
