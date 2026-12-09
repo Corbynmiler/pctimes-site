@@ -97,6 +97,12 @@ contributors:
     email: ''
     self_authored: false
     notes: Sheet was unclear — confirm which organisation this is before chasing.
+  - key: emma_chatterton_mp
+    organisation: Emma Chatterton MP
+    display_name: Emma Chatterton
+    email: emma.chatterton@national.org.nz
+    self_authored: false
+    notes: ''
 slots:
   - issue_date: '2026-01-30'
     due_date: '2026-01-22'
